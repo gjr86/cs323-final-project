@@ -12,7 +12,6 @@ and compares both with the exact levels E_n = n + 1/2.
 | `schrodinger1D.cpp` | Builds the Hamiltonian, runs the library solver and RQI, prints an RQI-vs-library comparison |
 | `Makefile` | Builds `schrodinger1D` (finds Eigen automatically) |
 | `plotter.ipynb` | Makes Figures 1 to 3 from the output files (saved to `figures/`) |
-| `validation.py` | Prints the numbers for Tables 1 and 2 in the report |
 
 ## Requirements
 
@@ -27,8 +26,6 @@ Run everything from this folder.
 ```bash
 make                                  # build
 ./schrodinger1D all                   # N = 100..1000, runs in under a minute
-python3 validation.py                 # Tables 1 and 2
-jupyter nbconvert --to notebook --execute --inplace plotter.ipynb   # Figures 1-3 -> figures/
 ```
 
 `./schrodinger1D 500` runs a single N (any N >= 50); with no argument it asks for N.
