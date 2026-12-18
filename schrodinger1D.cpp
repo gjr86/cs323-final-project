@@ -1,4 +1,3 @@
-
 //
 // For each grid size N the program computes the lowest 50 eigenvalues of the
 // discretized Hamiltonian two independent ways:
@@ -211,6 +210,10 @@ int main(int argc, char **argv)
         std::cerr << "Error opening output files." << std::endl;
         return 1;
     }
+    // Full double precision in the files (the default is only 6 digits, which
+    // would hide everything below ~1e-6 when plotting RQI vs. library).
+    libfile << std::setprecision(17);
+    rqifile << std::setprecision(17);
  
     std::vector<int> Ns;
     std::string arg;
